@@ -1,0 +1,11 @@
+# Ignorar o arquivo de configuração
+/data/config.json
+
+# Ignorar node_modules
+node_modules/
+
+# Ignorar logs
+*.log
+
+# Ignorar arquivos temporários do sistema
+.DS_Store
